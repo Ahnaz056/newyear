@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy New Year My Dear MALATHY</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #e6d8ff, #d6c3ff, #cbb4ff);
+      color: #4b2c5e;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    .container {
+      padding: 60px 20px;
+      animation: fadeIn 2s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    h1 {
+      font-size: 2.6em;
+      margin-bottom: 10px;
+      color: #5a2d82;
+    }
+
+    h1 span {
+      color: #ff4d6d;
+    }
+
+    p {
+      font-size: 1.1em;
+      line-height: 1.9;
+      max-width: 700px;
+      margin: 20px auto;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.4);
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      margin-top: 40px;
+    }
+
+    h2 {
+      color: #6b3fa0;
+      margin-bottom: 15px;
+    }
+
+    .signature {
+      margin-top: 40px;
+      font-size: 1.1em;
+    }
+
+    /* Floating hearts */
+    .heart {
+      position: fixed;
+      bottom: -20px;
+      color: #ff4d6d;
+      font-size: 20px;
+      animation: floatUp 8s linear infinite;
+      opacity: 0.7;
+      pointer-events: none;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 0;
+      }
+      10% {
+        opacity: 0.8;
+      }
+      100% {
+        transform: translateY(-100vh) scale(1.5);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Happy New Year, <span>MALATHY</span> ❄️</h1>
+
+    <p>A new year… a new chapter… the same love</p>
+
+    <div class="card">
+      <h2>From My Heart 🖤</h2>
+
+      <p>
+        As this new year begins,<br>
+        I just want you to know one simple thing…<br><br>
+
+        You made my past year a little warmer,<br>
+        a little brighter, and a lot more meaningful.<br><br>
+
+        May this year bring you peace in your heart,<br>
+        smiles that stay longer,<br>
+        and dreams that slowly come true.<br><br>
+
+        Whatever this year holds,<br>
+        I hope it treats you gently.<br><br>
+
+        <strong>Happy New Year, My Dear MALATHY.</strong><br>
+        May it be as beautiful as your presence.
+      </p>
+    </div>
+
+    <div class="signature">
+      Always Love You 💙 ✨
+    </div>
+  </div>
+
+  <!-- Floating Hearts Script -->
+  <script>
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.className = "heart";
+      heart.innerHTML = "❤";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = Math.random() * 20 + 15 + "px";
+      heart.style.animationDuration = Math.random() * 3 + 5 + "s";
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 8000);
+    }
+
+    setInterval(createHeart, 500);
+  </script>
+
+</body>
+</html>
